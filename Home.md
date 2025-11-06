@@ -155,11 +155,9 @@ El diseño seguirá principios de:
 
 A continuación se presentan los primeros wireframes del proyecto. Estas imágenes están versionadas en el repositorio dentro de la carpeta `wireframe/` y se referencian con rutas relativas para que se vean correctamente en GitHub.
 
-![Login](wireframe/LOGINPHONE.png)
-
-![Recuperación de contraseña](wireframe/LOGINRECUPERACION.png)
-
-![Dashboard - Parámetros](wireframe/DASHBOARD.png)
+- https://github.com/DGM4891/chilpark/raw/main/wireframe/DASHBOARD.png
+- https://github.com/DGM4891/chilpark/raw/main/wireframe/LOGINPHONE.png
+- https://github.com/DGM4891/chilpark/raw/main/wireframe/LOGINRECUPERACION.png
 
 
 ---
