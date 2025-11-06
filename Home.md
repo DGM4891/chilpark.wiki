@@ -155,11 +155,10 @@ El diseño seguirá principios de:
 
 A continuación se presentan los primeros wireframes del proyecto. Estas imágenes están versionadas en el repositorio dentro de la carpeta `wireframe/` y se referencian con rutas relativas para que se vean correctamente en GitHub.
 
-![Login](https://github.com/DGM4891/chilpark/raw/main/wireframe/login-phone.png)
+![login-recuperacion-de-contrasena](https://github.com/user-attachments/assets/fbeea4dd-1922-48ed-83ab-1af4eb7df806)
+![login-phone](https://github.com/user-attachments/assets/60d3be9f-5949-4661-982d-3e8e3ffc80ef)
+![dashboard-parametros-phone](https://github.com/user-attachments/assets/5e2b2562-a6e5-4425-b499-d103039011a3)
 
-![Recuperación de contraseña](https://github.com/DGM4891/chilpark/raw/main/wireframe/login-recuperacion-de-contrasena.png)
-
-![Dashboard - Parámetros](https://github.com/DGM4891/chilpark/raw/main/wireframe/dashboard-parametros-phone.png)
 
 ---
 
